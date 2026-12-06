@@ -1,0 +1,30 @@
+[package]
+name = "folio"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+eframe = { version = "=0.38.0", default-features = false, features = [
+    "glow",
+    "default_fonts"
+] }
+
+typst = "=0.15.1"
+typst-render = "=0.15.1"
+typst-pdf = "=0.15.1"
+typst-ide = "=0.15.1"
+typst-kit = { version = "=0.15.1", features = ["datetime", "system-files", "system-downloader", "embedded-fonts", "scan-fonts"] }
+typst-syntax = "=0.15.1"
+typst-utils = "=0.15.1"
+serde = { version = "1", features = ["derive"] }
+toml = "0.8"
+serde_json = "1"
+ecow = "0.2"
+rfd = "0.17"
+typst-layout = "=0.15.1"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = true
