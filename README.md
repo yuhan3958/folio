@@ -7,10 +7,8 @@ Folio는 Windows 우선 네이티브 Typst 에디터입니다. Rust 단일 실�
 Windows에서 MSVC Rust 도구 체인, Visual Studio C++ Build Tools 및 OpenGL 드라이버가 필요합니다. 의존성 버전은 `Cargo.lock`에 고정되어 있습니다.
 
 ```powershell
-cargo build --locked --release
+cargo build --release
 .\target\release\folio.exe
-.\target\release\folio.exe C:\docs\paper\main.typ
-.\target\release\folio.exe C:\docs\paper
 ```
 
 파일 또는 폴더를 여러 개 인자로 전달할 수 있습니다. 기본 Windows 릴리스 실행 파일은 콘솔 없이 시작합니다. 앱을 실행할 때 Typst CLI, Tinymist, WebView를 별도로 설치할 필요가 없습니다. 한글 편집기 글리프에는 Windows의 맑은 고딕을 폴백으로 사용합니다. 문서 PDF에 사용할 글꼴은 Typst가 시스템 글꼴 및 내장 글꼴에서 찾습니다. `@preview` 패키지가 로컬에 없으면 Typst 패키지 서버에 접속합니다.
