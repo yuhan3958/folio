@@ -6,7 +6,8 @@ edition = "2024"
 [dependencies]
 eframe = { version = "=0.38.0", default-features = false, features = [
     "glow",
-    "default_fonts"
+    "default_fonts",
+    "clipboard"
 ] }
 
 typst = "=0.15.1"
